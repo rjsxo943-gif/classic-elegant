@@ -117,7 +117,7 @@
     };
     setMeta('property', 'og:title', m.title);
     setMeta('property', 'og:description', m.description);
-    setMeta('property', 'og:image', 'https://rjsxo943-gif.github.io/classic-elegant/images/og/6.jpg');
+    setMeta('property', 'og:image', 'https://rjsxo943-gif.github.io/classic-elegant/images/og/8.jpg');
     setMeta('name', 'description', m.description);
   }
 
